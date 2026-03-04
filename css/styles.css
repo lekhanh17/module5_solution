@@ -1,0 +1,29 @@
+body { font-family: Arial, sans-serif; }
+
+.navbar { border-radius: 0; }
+.navbar-brand { font-weight: 700; font-size: 28px; }
+
+.tile {
+  background: #ddd;
+  border: 2px solid #aaa;
+  padding: 25px;
+  margin-bottom: 20px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.section-box {
+  background: #999;
+  border: 2px solid #333;
+  padding: 20px;
+  min-height: 1000px; /* cho đủ cao để scroll */
+}
+
+.section-box h3 { margin-top: 0; font-weight: 700; }
+
+.loading {
+  font-size: 20px;
+  font-weight: 700;
+}
